@@ -5,6 +5,13 @@ Welcome to the Amazin Bookstore wiki! \
 [Kanban Board](https://github.com/users/jtkandrews/projects/1) \
 [References and Resources](https://github.com/jtkandrews/SYSC4806Project/wiki/References-and-Resources)
 
+### Developers
+Grant Phillips \
+Joseph Andrews \
+Zachary Dredge \
+Tharsan Sivathansan \
+Anas Ayoubi \
+
 # Description
 
 # Background
