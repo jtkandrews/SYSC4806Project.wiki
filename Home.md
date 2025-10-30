@@ -3,7 +3,7 @@ Welcome to the Amazin Bookstore wiki! \
 # Quick Links
 [Project Requirements](Requirements) \
 [Kanban Board](https://github.com/users/jtkandrews/projects/1) \
-[[References and Resources](https://github.com/jtkandrews/SYSC4806Project/wiki/References-and-Resources)
+[References and Resources](https://github.com/jtkandrews/SYSC4806Project/wiki/References-and-Resources)
 
 # Description
 
