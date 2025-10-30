@@ -1,3 +1,3 @@
-Welcome to the SYSC4806Project wiki!
+Welcome to the Amazin Bookstore wiki!
 
 View Project Requirements [Here](Requirements)
