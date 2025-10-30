@@ -10,7 +10,7 @@ Grant Phillips \
 Joseph Andrews \
 Zachary Dredge \
 Tharsan Sivathansan \
-Anas Ayoubi \
+Anas Ayoubi
 
 # Description
 
