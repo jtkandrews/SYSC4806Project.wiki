@@ -6,11 +6,11 @@ Welcome to the Amazin Bookstore wiki! \
 [References and Resources](https://github.com/jtkandrews/SYSC4806Project/wiki/References-and-Resources)
 
 ### The Team
-Grant Phillips \
-Joseph Andrews \
-Zachary Dredge \
-Tharsan Sivathansan \
-Anas Ayoubi
+[Grant Phillips](https://github.com/grantphillips13) \
+[Joseph Andrews](https://github.com/jtkandrews) \
+[Zachary Dredge](https://github.com/zdredge) \
+[Tharsan Sivathansan](https://github.com/tharsan18) \
+[Anas Ayoubi](https://github.com/AnasAyoubi)
 
 # Description
 
