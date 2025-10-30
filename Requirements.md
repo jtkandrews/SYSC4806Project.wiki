@@ -14,13 +14,16 @@
 
 # Non-Functional Requirements
 Security Requirements
+
 12. The system must use role-based access control to distinguish between owner and user actions.
 
 Performance Requirements
+
 13. The system should return search and filter operations within two seconds under normal load.
 14. The system should simulate purchases, including updating the inventory database, within three seconds under normal load.
 
 Technology & Implementation Requirements
+
 15. The system should adhere to coding standards, including unit tests where applicable.
 16. The system shall implement Svelte for the front-end application.
 17. The system should use Jaccard distance when recommending books to users based on their past purchases. 
