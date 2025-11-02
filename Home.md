@@ -1,5 +1,5 @@
 Welcome to the Amazin Bookstore wiki! \
-![GitHub Project progress](https://img.shields.io/badge/Project%20Progress-20%25-green)
+![GitHub Project progress](https://img.shields.io/badge/Project%20Progress-33%25-yellow)
 # Quick Links
 [Project Requirements](Requirements) \
 [Kanban Board](https://github.com/users/jtkandrews/projects/1) \
