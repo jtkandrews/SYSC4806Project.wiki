@@ -13,9 +13,12 @@ Welcome to the Amazin Bookstore wiki! \
 [Anas Ayoubi](https://github.com/AnasAyoubi)
 
 # Description
-** Taken from the course Brightspace **
-
-Bookstore Owner can upload and edit Book information (ISBN, picture, description, author, publisher,...) and inventory. User can search for, and browse through, the books in the bookstore, sort/filter them based on the above information. User can then decide to purchase one or many books by putting them in the Shopping Cart and proceeding to Checkout. The purchase itself will obviously be simulated, but purchases cannot exceed the inventory. User can also view Book Recommendations based on past purchases. This is done by looking for users whose purchases are most similar (using Jaccard distance: Google it!), and then recommending books purchased by those similar users but that the current User hasn't yet purchased.
+The Amazin Online Bookstore System allows bookstore owners to easily manage their catalog while giving users a smooth and intuitive shopping experience.
+### Features 
+* Book Management – Owners can upload, edit, and manage book details such as ISBN, title, author, publisher, description, price, inventory, and cover image.
+* Browse & Search – Users can search, sort, and filter books based on different attributes like title, author, and publisher.
+* Shopping Cart & Checkout – Users can add multiple books to their cart and proceed to a simulated checkout process. The system enforces inventory limits to prevent over-purchasing.
+* Personalized Recommendations – The platform uses Jaccard distance to find users with similar purchase histories and recommends books they’ve bought that the current user hasn’t yet discovered.
 
 # Background
 
